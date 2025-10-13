@@ -1,0 +1,25 @@
+---
+title: "Data-Analysis"
+format: html
+---
+
+```{r}
+file_path <- file.path("..","data","data.csv")
+df <- read.csv(file_path)
+```
+
+```{r}
+head(df)
+```
+
+```{r}
+colnames(df)
+```
+
+```{r}
+summary(df)
+```
+
+```{r}
+frequency(as.ordered(df$A3.2),plot=FALSE)
+```
